@@ -9,8 +9,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "QuicUI",
-            url: "https://github.com/Ikolvi/quicui-ios/releases/download/0.1.0/QuicUI.xcframework.zip",
-            checksum: "98e6ca815b59033af658ca6a41e34d05fe372886865f5547f48be8b2d113ea5c"
+            url: "https://github.com/Ikolvi/quicui-ios/releases/download/0.1.1/QuicUI.xcframework.zip",
+            checksum: "1b0c7bf79b1fa793294e92e47a532ce9707239263568f9ef2090a8d1ec2dff6f"
         ),
     ]
 )
