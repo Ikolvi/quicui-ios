@@ -9,8 +9,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "QuicUI",
-            url: "https://github.com/Ikolvi/quicui-ios/releases/download/0.1.8/QuicUI.xcframework.zip",
-            checksum: "38292426aa9b1b93b9127fea6c8c03a6d3c44c0a49edd8277e26021dc78052d7"
+            url: "https://github.com/Ikolvi/quicui-ios/releases/download/0.1.9/QuicUI.xcframework.zip",
+            checksum: "f377aa8d45fd2665cf0ac8a36db129fcfa823b8b4a8b5605632d4d7f6902ff45"
         ),
         // The SDK's privacy manifest (required-reason APIs: disk space, file timestamps, boot time).
         .target(name: "QuicUIPrivacy", path: "Privacy", resources: [.copy("PrivacyInfo.xcprivacy")]),
